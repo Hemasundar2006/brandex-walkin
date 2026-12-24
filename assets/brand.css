@@ -38,3 +38,66 @@ input,select,textarea{background:#0e130e;border-color:#8fa39670}
  #scenery video:nth-child(4){object-position:35% center}
  #scenery video:nth-child(5){object-position:55% center}
 }
+@media(max-width:1120px),(pointer:coarse){
+ body{--g:max(5vw,env(safe-area-inset-left),env(safe-area-inset-right))}
+ button,a{touch-action:manipulation}
+ #ride,#orbit,article{touch-action:pan-y pinch-zoom}
+ #mobilemenu,header .pill,.pill,#ask,#below,#email,#chapters .close,dialog>button:first-child{min-height:44px}
+ #mobilemenu,#chapters .close,dialog>button:first-child{min-width:44px}
+ #ask{border:0;text-decoration:underline;text-underline-offset:5px;margin:0;padding:0 14px;font-size:14px}
+ #below{padding:0 15px;border-radius:30px;background:#070a07bf;border:1px solid #ffffff40}
+ dialog{width:min(92vw,480px);max-width:94vw;max-height:calc(94dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));padding:18px;overscroll-behavior:contain;overflow:auto}
+ dialog h2{margin:6px 0 20px;font-size:22px}
+ dialog input,dialog select,dialog textarea,#contactForm :is(input,select,textarea){font-size:16px;min-height:46px;scroll-margin-block:12svh}
+ dialog textarea{height:80px}
+ dialog form button{width:100%;margin-top:6px}
+ #services #contact{padding:7svh var(--g) calc(5svh + env(safe-area-inset-bottom))}
+ #contactForm{gap:16px}
+ #contactForm .pill{width:100%}
+ #contact address{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:20px;align-items:center}
+ #contact address :is(a,button){display:flex;align-items:center;min-height:44px;margin:0;overflow-wrap:anywhere}
+ #contact address button{color:var(--lime)}
+}
+@media(max-width:760px),(max-height:540px) and (orientation:landscape){
+ header{top:calc(10px + env(safe-area-inset-top));padding:0 0 8px}
+ header .pill{padding:0 12px;font-size:12px}
+ footer{bottom:calc(12px + env(safe-area-inset-bottom))}
+ aside{gap:0;border-radius:28px;background:#070a07ad;box-shadow:0 0 0 1px #ffffff30}
+ aside button,aside button.on{width:44px;height:44px;background:none!important;outline:none;border:none;opacity:1;border-radius:50%;display:grid;place-items:center}
+ aside button:before{content:attr(data-step);font:600 12px var(--mono);display:grid;place-items:center;width:34px;height:34px;border-radius:50%}
+ aside button.on:before{color:#070a07;background:var(--lime)}
+ aside button:focus-visible{outline:2px solid white}
+ #next,#next:has(.new-badge){display:flex;align-items:center;gap:7px;font-size:0;letter-spacing:0;min-height:44px}
+ #next .new-badge{display:none}
+ #next i,#next:has(.new-badge) i{display:grid;margin:0;width:34px;height:34px;font:20px var(--sans)}
+ #next:after{content:attr(data-short);font:600 11px var(--mono);letter-spacing:.04em}
+ article,.inside~article{bottom:calc(max(74px,12svh) + env(safe-area-inset-bottom))}
+ article p,.inside~article p{margin-bottom:5px}
+ #orbit{padding-bottom:calc(3svh + env(safe-area-inset-bottom))}
+ #orbit h2{top:calc(4svh + env(safe-area-inset-top))}
+ #detail h3{margin:4px 0;max-width:calc(var(--d)*.62);line-height:1.04}
+ #detail p{font-size:clamp(12px,3.5vw,16px)}
+ #below{margin-top:8svh}
+}
+@media(max-width:360px){
+ #next:after{font-size:10px}
+ header .pill{padding:0 9px}
+ #detail{inset:10% 16%}
+ #detail p{line-height:1.2}
+}
+@media(max-width:760px) and (orientation:portrait){
+ #detail p{max-width:calc(var(--d)*.67);font-size:clamp(12px,calc(var(--d)*.047),16px)}
+ #detail b{font-size:10px}
+ #ask{position:relative;top:2px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ #below{margin:0}
+ #orbit{padding:env(safe-area-inset-top) var(--g) env(safe-area-inset-bottom);--d:min(62svh,30vw)}
+ #orbit h2{font-size:min(5vw,7svh)}
+ #orbit #mobileCopy{font-size:13px;line-height:1.35}
+ header{top:calc(3px + env(safe-area-inset-top));padding:0}
+ footer{bottom:calc(4px + env(safe-area-inset-bottom))}
+ article,.inside~article{bottom:calc(54px + env(safe-area-inset-bottom))}
+ .inside~article h1{font-size:min(8svh,6vw)}
+ .inside~article p{max-width:58vw;font-size:13px;margin:4px 0}
+}
