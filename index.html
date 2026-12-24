@@ -1,0 +1,372 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>BrandEx Media — Vizag</title><link rel=icon href=data:,>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#07191c;color:white;font:16px Arial,sans-serif;height:auto;--o:#c4e86d;--g:5vw}button,input,textarea,select{font:inherit;color:inherit}button{background:none;border:none;cursor:pointer;padding:0}button:hover{color:#c4e86d}main,main:after,img{position:fixed;inset:0;width:100%;height:100%}main{background:url(assets/coast.png) center/cover;overflow:hidden}img{object-fit:cover;object-position:82% 50%;opacity:0}img:first-child{object-position:60% 50%;opacity:1}main:after{content:'';background:linear-gradient(#00101599,transparent 23%,transparent 60%,#001014da),linear-gradient(90deg,#001214aa,transparent 68%)}
+header,footer{position:fixed;left:var(--g);right:var(--g);display:flex;align-items:center;justify-content:space-between}header{top:4vh}nav{display:flex;gap:3vw;font-size:14px}nav button{padding:10px 0;text-shadow:0 1px 6px #000}nav .on{border-bottom:2px solid var(--o)}.logo{font:bold 23px/.86 Arial;letter-spacing:-1.5px;display:flex;align-items:center;gap:9px;text-align:left}.logo svg{width:45px;fill:var(--o)}.pill{border-radius:40px;padding:14px 21px;font:bold 14px Arial;background:white;color:#101817}.pill:hover{background:var(--o);color:black}
+article{position:fixed;left:var(--g);top:49%;transform:translateY(-50%);max-width:90vw}small,footer,.tag{font: bold 11px monospace;letter-spacing:1.6px;text-transform:uppercase}small:before{content:'';display:inline-block;width:30px;height:2px;vertical-align:middle;margin-right:12px;background:var(--o)}h1{font:bold min(10vw,16vh)/.85 Arial;letter-spacing:-.082em;margin: .19em 0 .22em -.05em}em{font-style:normal;color:var(--o)}p{font-size:clamp(16px,1.4vw,23px);line-height:1.45;max-width:23em;margin:0 0 22px;color:#f1f3ef;text-wrap:balance}.tag{position:fixed;background:#06181bd9;border:1px solid #ffffff70;padding:10px 13px;border-radius:6px;font-size:10px;letter-spacing:1px;backdrop-filter:blur(7px);white-space:nowrap}.tag:after,.tag:before{content:'';position:absolute;left:50%;top:100%;height:var(--l);width:1px;background:white}.tag:before{top:calc(100% + var(--l));background:var(--o);width:9px;height:9px;margin:-4px;border-radius:100%;box-shadow:0 0 0 5px #ffffff50}.tag:hover{background:#07191c}
+footer{bottom:5vh}footer button{font:inherit;text-transform:inherit;letter-spacing:inherit}i{display:inline-grid;place-items:center;border:1px solid #ffffff85;width:45px;height:45px;border-radius:100%;font:22px Arial;margin-right:14px}aside{display:flex;align-items:center;gap:10px}aside button{width:6vw;height:46px;border-radius:6px;background:center/cover;opacity:.65;border:1px solid #ffffff80}aside .on{outline:2px solid var(--o);outline-offset:3px;opacity:1}aside span{margin-right:14px}dialog{background:#092225;color:white;border:1px solid #ffffff40;border-radius:18px;width:min(92vw,460px);padding:28px}dialog::backdrop{background:#001012bb;backdrop-filter:blur(10px)}input,textarea,select{display:block;width:100%;padding:12px;margin:6px 0 17px;background:#112f32;border:1px solid #ffffff55;border-radius:6px}dialog p{font-size:14px}body:has(dialog[open]){overflow:hidden}
+@media(max-width:850px){nav,.tag,aside span{display:none}.pill{font-size:12px;padding:12px}.logo{font-size:18px}.logo svg{width:36px}aside button{width:10vw;height:33px}footer{font-size:9px;letter-spacing:.7px}i{width:32px;height:32px;margin-right:6px}article{top:59%}h1{font-size:min(16vw,13vh)}main:after{background:linear-gradient(#001014aa,transparent 25%,#001014b0 57%,#001014e0)}p{max-width:82vw}small{font-size:10px}}
+@media(max-height:520px){article{top:52%}h1{font-size:11vh;margin:.1em 0}p{font-size:13px;margin-bottom:5px}footer{bottom:2vh}aside button{height:26px}header{top:2vh}}
+@media(prefers-reduced-motion:no-preference){.tag{animation:rise .75s backwards ease-out}@keyframes rise{from{translate:0 40px;opacity:0}}}
+main{background-image:url(assets/frames/000.jpg)}
+canvas{width:100%;height:100%;object-fit:cover}
+main:after{background:linear-gradient(#00151599,transparent 19%,transparent 75%,#001515bf),linear-gradient(90deg,rgba(0,16,16,var(--shade,.62)),transparent 69%)}
+#ride{height:850vh}section{position:relative;background:#03251d;padding:10vh var(--g);min-height:100vh}
+section h2{font-size:clamp(42px,7vw,105px);letter-spacing:-.07em;margin:24px 0 50px}
+section div{border-top:1px solid #ffffff40;padding:32px 0;display:grid;grid-template-columns:7% 43% 43% 7%;align-items:center}
+section h3{font-size:clamp(22px,2.5vw,44px);letter-spacing:-.045em;margin:0}section p{font-size:17px;margin:0;color:#cfddd5}
+section b{color:var(--o);font:14px monospace}section a{display:inline-block;color:white;margin:32px 20px 0 0}section i{margin:0}
+@media(max-aspect-ratio:14/10){canvas{object-fit:contain}main{background:#021b18}article{top:74%;transform:translateY(-30%)}h1{font-size:min(10vw,6vh);margin:.12em 0}article p{font-size:14px;margin-bottom:8px}main:after{background:linear-gradient(transparent 48%,#021b18 76%)}footer{bottom:2vh}article small{display:none}}
+@media(max-width:760px){section div{grid-template-columns:10% 75% 15%;gap:12px 0}section p{grid-row:2;grid-column:2/4}section button{grid-column:3;grid-row:1}section i{width:36px;height:36px}article{top:71%}article p{font-size:clamp(12px,1.8vh,15px)}}
+#ambient{display:none}#flight{position:relative}
+@media(max-aspect-ratio:14/10){#ambient{display:block;position:absolute;object-fit:cover;filter:blur(20px) brightness(.49);transform:scale(1.15)}}
+@media(max-width:1050px){nav{gap:1.4vw;font-size:12px}}
+
+.logo{width:160px!important;background-size:119% auto!important;filter:drop-shadow(0 1px 5px #0004)}
+header{top:3.2vh;padding-bottom:2.3vh;border-bottom:1px solid #ffffff38}
+nav button{font-weight:500;font-size:13px}
+nav .on{color:var(--o);border:0}
+h1{font-size:min(8.8vw,14vh);font-weight:500;letter-spacing:-.075em;line-height:.95}
+.intro~article h1{font-size:min(11vw,17vh);font-weight:600}
+.intro~article em{font:italic 1.04em/.9 Georgia,serif;letter-spacing:-.07em}
+article{top:51%}article p{font-size:clamp(16px,1.32vw,22px);max-width:22em}
+aside button{width:6.6vw;height:4vw;border-radius:4px}aside{gap:14px}
+small,footer{font:500 11px Arial;letter-spacing:2.3px}
+.pill{background:#fff9ee;padding:15px 23px}
+.pill:hover{background:var(--o)}section{background:#081e22}
+main{background:url(assets/coast.png) 63% center/cover}
+main:after{background:linear-gradient(#02111799,transparent 25%,transparent 65%,#01131cd9),linear-gradient(90deg,rgba(0,16,16,var(--shade,.62)),transparent 68%)}
+@media(min-aspect-ratio:2/1){#flight{object-position:center 32%}}
+@media(max-width:1120px){nav{display:none}}
+@media(max-aspect-ratio:14/10){
+.intro #flight,.inside #flight{object-fit:cover;object-position:64% center}
+.inside #flight{object-position:78% center}
+.passing #flight{object-fit:cover;height:min(100%,91vw);top:50%;transform:translateY(-50%);mask-image:linear-gradient(transparent,#000 11%,#000 92%,transparent)}
+main:after{background:linear-gradient(#02111799,transparent 22%,transparent 39%,#01131cd9 80%,#01131cf5)}
+article{top:auto;bottom:16vh;transform:none}
+article small{display:block;font-size:10px}
+.intro~article h1{font-size:min(19vw,11vh)}
+article h1{font-size:min(15vw,10vh)}
+article p{font-size:16px;margin-bottom:12px}
+footer{bottom:4vh}
+}
+@media(max-width:760px){
+.logo{width:119px!important;height:42px!important}
+.pill{padding:12px 16px}
+aside{gap:8px}aside button{width:10vw;height:8vw}
+footer{font-size:9px;letter-spacing:1px}
+header{top:2vh}
+}
+@media(max-height:550px){header{top:1vh;padding:0}.intro~article h1,article h1{font-size:12vh}article p{font-size:13px}article{top:51%;bottom:auto;transform:translateY(-45%)}}
+header{transition:opacity .2s}.passing~header{opacity:0;pointer-events:none} @media(prefers-reduced-motion:reduce){header{transition:none}}@media(max-aspect-ratio:14/10){
+main #flight,main.intro #flight,main.inside #flight,main.passing #flight{object-fit:cover;object-position:center;height:min(100%,82vw);top:46%;transform:translateY(-50%);mask-image:linear-gradient(transparent,#000 7%,#000 94%,transparent)}
+main:after{background:linear-gradient(#02111799,transparent 27%,transparent 52%,#01131ccf 79%,#01131cf5)}
+article{bottom:12vh}
+.intro~article h1{font-size:min(16vw,9vh)}
+}
+
+#ambient{display:none!important}
+#mobilemenu{display:none}
+#chapters button{display:block;width:100%;padding:16px 2px;text-align:left;border-bottom:1px solid #ffffff38}
+#chapters .close{float:right;width:36px;padding:4px;text-align:center;font-size:24px;border:0}
+.inside~article{top:auto;bottom:17vh;transform:none}
+.inside~article h1{font-size:clamp(44px,5vw,83px);line-height:.95;margin:.17em 0 .24em}
+.inside~article p{font-size:clamp(15px,1.18vw,20px);max-width:24em}
+.passing~header{opacity:1;pointer-events:auto}
+.passing~header nav{visibility:hidden}
+.passing~header{border-color:transparent}
+article{text-shadow:0 1px 18px #0006}
+@media(max-width:1120px){
+ #mobilemenu{display:block;width:43px;height:43px;border-radius:100%;border:1px solid #ffffff7a;color:white;font-size:20px;margin-left:10px;background:#061e2566}
+ header .pill{margin-left:auto}
+}
+@media(max-aspect-ratio:14/10){
+ main:is(.intro,.inside,.passing) canvas#flight{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transform:none;mask-image:none}
+ main{background-position:64% center}
+ main:after{background:linear-gradient(#001017a6,transparent 23%,transparent 45%,rgba(0,12,17,var(--shade)) 80%,#000e17db)}
+ main.passing:after{background:linear-gradient(#00111b9c,transparent 18%,transparent 78%,#00111bd9)}
+ header{padding-top:env(safe-area-inset-top);top:2svh;padding-bottom:1.45svh}
+ footer{bottom:calc(3.3svh + env(safe-area-inset-bottom))}
+ article,.inside~article{top:auto;bottom:calc(12svh + env(safe-area-inset-bottom));transform:none}
+ .intro~article h1{font-size:min(18vw,10svh);line-height:.9}
+ .inside~article h1{font-size:min(10.9vw,6.1svh);line-height:1;letter-spacing:-.052em}
+ .inside~article h1 br{display:none}
+ .inside~article h1 span{display:inline}
+ article p,.inside~article p{font-size:clamp(14px,3.8vw,19px);margin:10px 0;line-height:1.36;max-width:min(86vw,25em)}
+ .inside~article small{font-size:9px}
+ article .pill{margin-top:3px}
+ #ride{height:920svh}
+ aside button{height:clamp(35px,9vw,50px);width:clamp(36px,10vw,62px)}
+ aside span{display:none}
+ footer{font-size:10px;letter-spacing:1px}
+}
+@media(max-width:540px){
+ header .logo{width:clamp(93px,28vw,128px)!important}
+ header .pill{font-size:12px;padding:12px 14px}
+ #mobilemenu{height:38px;width:38px;margin-left:8px}
+ aside{gap:8px}#next i{width:32px;height:32px}
+ #next{font-size:9px;letter-spacing:.55px}
+ section{padding-top:8svh;padding-bottom:8svh}section div{padding:23px 0}section p{font-size:15px}
+}
+@media(max-width:365px){#next{font-size:0}#next i{font-size:21px}}
+@media(max-height:540px) and (orientation:landscape){
+ header{top:1.6vh;padding:0;border:none}.logo{width:100px!important;height:40px!important}
+ .intro~article,.inside~article{top:auto;bottom:18vh;transform:none}
+ .intro~article h1,.inside~article h1{font-size:10vh;margin:3px 0}
+ .inside~article h1 br{display:none}
+ article p,.inside~article p{font-size:13px;margin:6px 0;max-width:45vw}
+ article small{display:none}.pill{padding:10px 15px;font-size:12px}
+ footer{bottom:2.2vh}aside button{height:30px;width:48px}
+}
+
+.new-badge{display:inline-block;background:#c4e86d;color:#142321;border-radius:99px;padding:4px 7px;margin-left:7px;vertical-align:middle;font:700 10px/1 Arial,sans-serif;letter-spacing:.08em;text-shadow:none;text-transform:uppercase;white-space:nowrap}
+#services h2 .new-badge{vertical-align:top;margin: .75em 0 0 12px;padding:6px 10px;font-size:clamp(10px,1vw,14px)}
+@media(max-width:600px){#services h2{font-size:10.7vw}#services h2 .new-badge{margin-left:7px;padding:5px 7px}#next .new-badge{font-size:8px;padding:4px 5px;margin-left:4px}}
+@media(max-width:365px){#next:has(.new-badge){font-size:8px;letter-spacing:0}#next:has(.new-badge) i{display:none}}
+#services{padding:0;background:#09091c;isolation:isolate}
+#services div{display:block;border:0;padding:0}
+#orbit-run{height:390svh}
+#orbit{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(ellipse at 9% 13%,#49369d80,transparent 55%),radial-gradient(ellipse at 95% 74%,#68215c66,transparent 49%),linear-gradient(155deg,#141339,#09091c 79%);--d:min(58svh,57vw,690px)}
+#orbit h2{margin:0 0 10svh;font-size:clamp(32px,5.3svh,68px);font-weight:500;letter-spacing:-.055em}
+#wheel{position:relative;width:var(--d);height:var(--d);flex:none;border-radius:50%;background:radial-gradient(circle,#12102b 30%,#272059 64%,#8f69fa52);box-shadow:0 0 0 1px #b391ff91,0 0 55px #773cff55,inset 0 0 36px #906aff38}
+#wheel:before,#wheel:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+#wheel:before{inset:-17%;border:1px solid #d5baff29;box-shadow:0 0 65px #a68aff22,inset 0 0 40px #ab75ff12}
+#rotor{z-index:1}
+#wheel:after{inset:6%;border:1px dashed #d1bdff42}
+#rotor{position:absolute;inset:0;pointer-events:none}
+#rotor svg.track{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:rotate(-90deg);filter:drop-shadow(0 0 5px #ffc46e99)}
+#rotor .node{pointer-events:auto;background:linear-gradient(145deg,#393164,#171331);border-color:#ad96ff8c;color:#f4edff;transition:scale .3s,color .3s,box-shadow .3s}
+#rotor .node:hover{border-color:var(--o)}
+.node{position:absolute;translate:-50% -50%;width:clamp(68px,calc(var(--d)*.225),136px);aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6%;border:1px solid #73908b;border-radius:50%;background:#102f32;color:#e5efed;font:500 clamp(11px,calc(var(--d)*.024),15px)/1.1 Arial;transition:scale .35s,background .35s,color .35s;z-index:2}
+.node svg{width:24%;height:24%}
+.node span{max-width:85%}
+#rotor .node[aria-pressed=true]{background:linear-gradient(145deg,#fff3d4,#ffbd76);border-color:#ffedcf;color:#231336;scale:1.11;box-shadow:0 0 0 6px #c4e86d19,0 0 42px #ffb75563}
+.node:hover{border-color:var(--o)}
+#detail{position:absolute;inset:17% 16%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+#detail b{font:12px monospace;letter-spacing:2px}
+#detail h3{font-size:calc(var(--d)*.084);font-weight:500;line-height:1;letter-spacing:-.05em;margin:5% 0;text-wrap:balance}
+#detail p{font-size:clamp(13px,calc(var(--d)*.029),18px);line-height:1.45;max-width:95%;color:#d0dedb}
+#ask{margin-top:6%;font-size:14px;color:var(--o);padding:6px 0;border-bottom:1px solid}
+#below{margin-top:9svh;font-size:13px;letter-spacing:.04em;color:#eeeaff}
+#services #contact{max-width:1050px;margin:auto;padding:10svh 6vw;min-height:85svh}
+#contact h3{font-size:clamp(34px,5vw,75px);line-height:1.05;margin:22px 0 30px;font-weight:500}
+#contactForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#contactForm label{font-size:14px;color:#ebefeb;min-width:0}
+#contactForm input,#contactForm select,#contactForm textarea{font-size:16px;width:100%;margin:9px 0 0}
+#contactForm label:nth-last-of-type(-n+2),#contactForm .form-action{grid-column:1/-1}
+#contactForm small{display:block;text-transform:none;letter-spacing:0;font:14px/1.5 Arial;margin-top:12px}
+#contactForm small:before{display:none}
+#contact address{font:14px Arial;line-height:1.7}
+@media(max-width:760px),(max-height:650px){
+ #orbit{--d:min(77vw,53svh);gap:0}
+ #orbit h2{margin-bottom:12svh;font-size:min(9vw,5.5svh)}
+ .node{width:calc(var(--d)*.25);gap:3px;font-size:clamp(10px,2.75vw,13px)}
+ .node span{display:none}.node svg{width:42%;height:42%}
+ #detail{inset:14%}#detail h3{font-size:calc(var(--d)*.079);margin:3% 0}
+ #detail p{display:block;font-size:clamp(11px,calc(var(--d)*.044),16px);line-height:1.28;margin:0;max-width:100%}#detail b{font-size:10px}#ask{font-size:12px;margin-top:2%;padding:4px 0}
+ #below{margin-top:12svh}
+ #contactForm{grid-template-columns:minmax(0,1fr)}
+}
+#mobileCopy{display:none}
+@media(max-height:550px) and (orientation:landscape){
+ #orbit{--d:65svh;display:grid;grid-template-columns:45% 42%;grid-template-rows:30% 35% 20%;align-content:center;justify-items:center}
+ #wheel{grid-column:1;grid-row:1/4}#orbit h2,#orbit #mobileCopy,#below{grid-column:2;margin:0;align-self:center}
+ #orbit h2{font-size:8svh}#orbit #mobileCopy{display:block;text-align:center;font-size:14px;min-height:0}#detail p{display:none}
+}
+#orbit{isolation:isolate;height:100dvh}
+#scenery,#scenery:after,#scenery video{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#scenery{z-index:-1;overflow:hidden}
+
+#scenery video{object-fit:cover;object-position:50% 50%;opacity:0;transition:opacity .88s cubic-bezier(.33,0,.22,1)}
+#scenery video.current{opacity:1}
+#scenery:after{content:"";background:linear-gradient(#08051ce6,#100a3226 30%,#100a321a 70%,#09091cde),radial-gradient(ellipse closest-side,#090821ad,transparent 95%)}
+#orbit h2,#below,#mobileCopy{text-shadow:0 2px 10px #050218,0 1px 3px #050218}
+#wheel{background:radial-gradient(circle,#100d27f7 25%,#211945eb 60%,#703daa5e)}
+@media(max-aspect-ratio:1/1){#scenery video{object-position:var(--focus) center}}
+@media(prefers-reduced-motion:reduce){#rotor .node,#scenery video{transition:none}}
+</style><link rel="stylesheet" href="assets/brand.css">
+<main class=intro><canvas id=ambient width=320 height=180></canvas><canvas id=flight width="1600" height="900"></canvas></main><header><button class=logo onclick="go(0)" aria-label="BrandEx Media home" style="width:126px;height:52px;background:url(assets/wordmark.png) center/contain no-repeat"></button><nav></nav><button class=pill onclick="brief()">Start a project　↗</button><button id=mobilemenu aria-label="Open navigation" onclick="$('dialog#chapters').showModal()">☰</button></header>
+<article><small></small><h1></h1><p></p><button class=pill onclick="brief()">Create a project brief　↗</button></article>
+<footer><button id=next></button><aside><span></span></aside></footer>
+<div id=ride></div><section id=services aria-label="More services">
+<div id=orbit-run><figure id=orbit style="margin:0">
+<div id=scenery aria-hidden=true>
+<video muted loop playsinline preload="none" poster="assets/service-content.jpg" src="assets/service-content.mp4" style="--focus:32%"></video>
+<video muted loop playsinline preload="none" poster="assets/service-social.jpg" src="assets/service-social.mp4" style="--focus:68%"></video>
+<video muted loop playsinline preload="none" poster="assets/service-branding.jpg" src="assets/service-branding.mp4" style="--focus:73%"></video>
+<video muted loop playsinline preload="none" poster="assets/service-influencer.jpg" src="assets/service-influencer.mp4" style="--focus:26%"></video>
+<video muted loop playsinline preload="none" poster="assets/service-web.jpg" src="assets/service-web.mp4" style="--focus:64%"></video>
+</div>
+<h2>More services<em>.</em><span class="new-badge">New</span></h2>
+<div id=wheel>
+<div id=rotor><svg class=track viewBox="0 0 100 100" aria-hidden="true"><circle id=arc cx=50 cy=50 r=50 fill=none stroke="#c4e86d" stroke-width=".48" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div>
+<figcaption id=detail><b></b><h3 aria-live=polite></h3><p></p><button id=ask>Enquire ↗</button></figcaption>
+</div>
+<p id=mobileCopy></p><button id=below>Scroll to explore ↓</button>
+</figure></div>
+<div id=contact><small>Contact BrandEx Media</small><h3>Tell us about your project<em>.</em></h3>
+<form id=contactForm><label>Your name<input name=contactName required autocomplete=name></label><label>Work email<input type=email name=contactEmail required autocomplete=email></label>
+<label>Service<select name=contactService></select></label><label>Project details<textarea name=contactMessage required rows=4 placeholder="What would you like to make, and when?"></textarea></label>
+<div class=form-action><button class=pill type=submit>Open email draft ↗</button><small>Review and send your enquiry in your email app.</small></div></form>
+<address><a href="mailto:teambrandexmedia@gmail.com">teambrandexmedia@gmail.com</a><a href="tel:+919494835771">+91 94948 35771</a><button onclick="go(0)">Back to Vizag ↑</button></address></div></section>
+<dialog><button style="float:right;font-size:26px" aria-label="Close" onclick="this.parentNode.close()">×</button><h2>Start a project</h2><form><label>Your name<input required></label><label>Service<select><option>Multiple services</option></select></label><label>Project details<textarea required rows=4 placeholder="Goals, dates and budget"></textarea></label><p>Download your brief to share with BrandEx Media. You can also open a draft in your email app.</p><button class=pill>Download brief ↓</button> <button type=button id=email>Email brief ↗</button></form></dialog>
+<dialog id=chapters><button aria-label="Close" class=close onclick="this.parentNode.close()">×</button><h2>Explore BrandEx</h2></dialog><script>
+const $=s=>document.querySelector(s), data=[
+['Overview','Visakhapatnam, India','BrandEx<br><em>Media</em>','Digital campaigns, live events and film production from the coast of Vizag.'],
+['Digital Marketing','01 / Digital','Digital<br>Marketing<em>.</em>','We shape your brand identity, pair you with creators and run digital campaigns.'],
+['Event Management','02 / Events','Event<br>Management<em>.</em>','From IT conferences to product launches, we coordinate the stage, the crew and every cue.'],
+['Production House','03 / Film','Production<br>House<em>.</em>','We supply cinema cameras and lighting, build sets and handle dubbing for your film.']]
+let cur=0,active=-1,reduce=matchMedia('(prefers-reduced-motion: reduce)'),range=()=>.94*($('#ride').offsetHeight-innerHeight)
+const stops=[0,166,360,580]
+function go(i){scrollTo(0,range()*stops[i]/580)}
+function brief(){$('dialog select').selectedIndex=active;$('dialog').showModal()}
+$('dialog form').onsubmit=e=>{e.preventDefault();let a=document.createElement('a');a.download='BrandEx-brief.txt';a.href=URL.createObjectURL(new Blob([['BrandEx Media',$('dialog input').value,$('dialog select').value,$('dialog textarea').value].join('\n\n')]));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+data.forEach(([name],i)=>{
+for(let parent of ['nav','aside']){let b=document.createElement('button');b.onclick=()=>go(i);b.title=name;b.setAttribute('aria-label',name);if(parent=='nav')b.textContent=name;else b.style.backgroundImage='url(assets/'+['coast','marketing','events','studio'][i]+'.png)';$(parent).append(b)}
+if(i){$('dialog select').add(new Option(name));}})
+const services=[
+['Content Creation','Brand shoots, short films, motion posters and styled product photography.'],
+['Social Media Marketing','Content calendars, posts and community management for your social channels.'],
+['Branding & Identity','Brand positioning, logos, typography and guidelines for print and digital use.'],
+['Influencer Marketing','Creator selection, campaign briefs and partnerships for product launches.'],
+['Web Development','Business websites and landing pages designed to turn visits into enquiries.']]
+services.forEach(([name])=>$('dialog select').add(new Option(name)))
+$('#email').onclick=()=>{if($('dialog form').reportValidity())location.href='mailto:teambrandexmedia@gmail.com?subject='+encodeURIComponent($('dialog select').value)+'&body='+encodeURIComponent($('dialog input').value+'\n'+$('dialog textarea').value)}
+const more=()=>$('#services').scrollIntoView()
+let link=document.createElement('button');link.innerHTML='More services ↓<span class=new-badge>New</span>';link.onclick=more;$('nav').append(link)
+let live=null;const surface=document.createElement('canvas');surface.width=1600;surface.height=900;function sizeFlight(){
+ let a=innerWidth/innerHeight,scale=Math.min(devicePixelRatio||1,Math.sqrt(1450000/(innerWidth*innerHeight)),1850/Math.max(innerWidth,innerHeight))
+ surface.width=Math.round(innerWidth*scale);surface.height=Math.round(innerHeight*scale)
+}
+sizeFlight()
+const ctx=$('#flight').getContext('2d'),cache=new Map()
+for(let b of document.querySelectorAll('nav button')){
+ let opt=document.createElement('button');opt.innerHTML=b.innerHTML;opt.onclick=()=>{$('#chapters').close();b.click()};$('#chapters').append(opt)}
+let wanted=0,shown=-1
+function load(n){
+ if(n<0||n>580||cache.has(n))return
+ let im=new Image();cache.set(n,im);im.onload=()=>{if(Math.abs(n-wanted)<Math.abs(shown-wanted)||shown<0)paint(n,im)}
+ im.src='assets/frames/'+String(n).padStart(3,'0')+'.jpg'
+}
+function paint(n,im){if(live&&im!==surface)return;if(!live)ctx.drawImage(im,0,0);let hero=n<45,stop=n>=145&&n<193||n>=338&&n<386||n>=528;
+$('main').className=hero?'intro':stop?'inside':'passing';shown=n}
+function draw(){
+ let target=Math.min(580,scrollY/range()*580),dir=target>=cur?1:-1
+ cur=reduce.matches||Math.abs(target-cur)<.05?target:cur+dir*Math.min(5,Math.abs(target-cur)*.088)
+ let k=cur<60?0:cur<249?1:cur<440?2:3
+ wanted=reduce.matches?stops[k]:Math.round(cur)
+ if(live){live(reduce.matches?wanted:cur,reduce.matches?0:performance.now()/1000);paint(wanted,surface)}else{load(wanted)
+ let im=cache.get(wanted)
+ if(im.complete&&im.naturalWidth&&shown!==wanted)paint(wanted,im)
+ for(let j=1;j<=(Math.abs(target-cur)>24?2:9);j++){load(wanted+j*dir);if(j<=3)load(wanted-j*dir)}
+ for(let n of cache.keys())if(Math.abs(n-wanted)>32)cache.delete(n)}
+ if(k!==active){active=k;let [,label,title,copy]=data[k];$('small').textContent=label;$('h1').innerHTML=k?title.replace('<br>','<br> '):title;$('p').textContent=copy;$('article button').hidden=k!==3;$('aside span').innerHTML='0'+(k+1)+'　/　04';$('#next').innerHTML=k===3?'<i>↓</i>More services<span class=new-badge>New</span>':'<i>↓</i>Scroll to explore';$('#next').onclick=k===3?more:()=>go(k+1);document.querySelectorAll('nav button,aside button').forEach((b,i)=>b.classList.toggle('on',i===k||i===k+5))}
+let opacity=reduce.matches?1:Math.max(0,Math.min(1,(k===0?43-cur:k===1?Math.min(cur-148,183-cur):k===2?Math.min(cur-334,381-cur):cur-530)/16))
+ $('article').style.opacity=opacity;$('article').inert=opacity<.5;$('main').style.setProperty('--shade',.65*opacity)
+ if(cur!==target)queue()
+ else if(live&&!reduce.matches&&!document.hidden&&scrollY<=range()*1.06&&((cur>67&&cur<234)||(cur>250&&cur<420)||cur>464)){
+ clearTimeout(actionTimer);actionTimer=setTimeout(queue,25)
+ }
+}
+let actionTimer
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)queue()})
+reduce.addEventListener('change',()=>queue())
+let pending=false;function update(){pending=false;draw()}function queue(){if(!pending){pending=true;requestAnimationFrame(update)}}onscroll=queue;onresize=()=>{sizeFlight();queue()};draw()
+</script><script>
+const run=$('#orbit-run'),wheel=$('#wheel'),inquiry=$('#contactForm')
+inquiry.contactService.innerHTML=$('dialog select').innerHTML
+const symbols=[
+'M3 6h18v14H3z M9 6l2-3h3l2 3 M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
+'M3 4h18v13h-9l-5 4v-4H3z M7 9h10 M7 13h6',
+'M12 2 22 12 12 22 2 12Z M12 7l5 5-5 5-5-5Z',
+'M9 6a3 3 0 1 1 6 0 3 3 0 1 1-6 0 M5 21v-3a7 7 0 0 1 14 0v3 M3 7v6 M21 7v6',
+'M8 6l-6 6 6 6 M16 6l6 6-6 6 M14 3l-4 18']
+const films=[...document.querySelectorAll('#scenery video')]
+let inView=false,filmIndex=0
+function playService(index){
+ filmIndex=index
+ films.forEach((film,k)=>{
+  const active=k===index
+  film.classList.toggle('current',active)
+  clearTimeout(film.stopTimer)
+  if(!inView||reduce.matches||document.hidden){film.pause();return}
+  if(active){
+   film.muted=true
+   film.play().catch(()=>{}) // Posters remain available under autoplay restrictions.
+  }else{
+   film.stopTimer=setTimeout(()=>film.pause(),950)
+   if(Math.abs(index-k)===1&&film.preload==='none')film.preload='metadata'
+  }
+ })
+}
+new IntersectionObserver(([entry])=>{
+ inView=entry.isIntersecting
+ playService(filmIndex)
+},{rootMargin:'120px 0px'}).observe($('#orbit'))
+reduce.addEventListener('change',()=>playService(filmIndex))
+document.addEventListener('visibilitychange',()=>playService(filmIndex))
+$('#orbit').addEventListener('pointerdown',()=>{
+ if(films[filmIndex].paused)playService(filmIndex)
+})
+
+let chosen=-1
+function jumpToStep(i){
+ const y=run.offsetTop+$('#services').offsetTop+(run.offsetHeight-$('#orbit').offsetHeight)*((i+.5)/5)
+ window.scrollTo({top:y,behavior:reduce.matches?'instant':'smooth'})
+}
+const nodes=services.map(([name],i)=>{
+ const a=i*2*Math.PI/5, btn=document.createElement('button')
+ btn.className='node';btn.style.left=(50+50*Math.sin(a))+'%';btn.style.top=(50-50*Math.cos(a))+'%'
+ btn.setAttribute('aria-label',name);btn.title=name
+ btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" aria-hidden="true"><path d="'+symbols[i]+'"/></svg><span>'+name+'</span>'
+ btn.onclick=()=>jumpToStep(i);$('#rotor').append(btn);return btn
+})
+let turn=0,destination=0,turnFrame=0
+function rotateTo(index){
+ cancelAnimationFrame(turnFrame)
+ destination=index
+ const from=turn,start=performance.now(),duration=540+Math.abs(index-from)*115
+ function tick(now){
+  const t=reduce.matches?1:Math.min(1,Math.max(0,(now-start)/duration))
+  turn=from+(index-from)*t*t*(3-2*t)
+  const degrees=turn*360/nodes.length
+  $('#rotor').style.transform='rotate('+(-degrees)+'deg)'
+  nodes.forEach(btn=>btn.style.transform='rotate('+degrees+'deg)')
+  $('#arc').style.strokeDashoffset=1-turn/nodes.length
+  const nearest=Math.round(turn)
+  if(Math.abs(turn-nearest)<.085)showService(nearest)
+  else if(chosen>=0)nodes[chosen].setAttribute('aria-pressed','false')
+  if(t<1)turnFrame=requestAnimationFrame(tick)
+ }
+ tick(start)
+}
+function syncOrbit(){
+ const pos=Math.max(0,Math.min(1,-run.getBoundingClientRect().top/Math.max(1,run.offsetHeight-$('#orbit').offsetHeight)))
+ const i=Math.min(4,Math.floor(pos*5))
+ if(i!==destination||chosen<0)rotateTo(i)
+}
+function showService(i){
+ if(chosen===i){nodes[i].setAttribute('aria-pressed','true');return}
+ chosen=i
+ playService(i)
+ nodes.forEach((b,k)=>b.setAttribute('aria-pressed',k===i))
+ $('#detail b').textContent='0'+(i+1)+' / 05'
+ $('#detail h3').textContent=services[i][0]
+ $('#detail p').textContent=$('#mobileCopy').textContent=services[i][1]
+ $('#below').textContent=i===4?'Contact us ↓':'Next service ↓'
+}
+function contactStep(){
+ inquiry.contactService.value=services[chosen][0]
+ $('#contact').scrollIntoView({behavior:reduce.matches?'instant':'smooth'})
+}
+$('#ask').onclick=contactStep
+$('#below').onclick=()=>destination===4?contactStep():jumpToStep(destination+1)
+addEventListener('scroll',syncOrbit,{passive:true});addEventListener('resize',syncOrbit);syncOrbit()
+ inquiry.onsubmit=e=>{e.preventDefault();const f=e.currentTarget; if(!f.reportValidity())return; const subject=encodeURIComponent('BrandEx project enquiry — '+f.contactService.value); const body=encodeURIComponent(`Name: ${f.contactName.value}\nEmail: ${f.contactEmail.value}\nService: ${f.contactService.value}\n\n${f.contactMessage.value}`); location.href=`mailto:teambrandexmedia@gmail.com?subject=${subject}&body=${body}`;};
+</script><script src="assets/textures.js"></script><script src="assets/scene.js"></script><script>
+if(window.startFlight)startFlight(surface).then(fn=>{
+ if(!fn)return
+ live=fn;surface.setAttribute("aria-hidden","true");surface.id='flight';$('#flight').replaceWith(surface);queue()
+}).catch(()=>{live=null})
+</script></html>
+
+
